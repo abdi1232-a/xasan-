@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carwash Company Premium Services</title>
+    <meta name="description" content="Premium car wash and detailing services. Book your appointment online today.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-car-side"></i> Carwash Company
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#book" class="cta-button-small">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Experience the <span class="highlight">Perfect Shine</span></h1>
+                <p>Premium eco-friendly car wash and detailing services delivered with precision.</p>
+                <a href="#services" class="cta-button">Explore Services</a>
+            </div>
+            <div class="hero-bg"></div>
+        </section>
+
+        <section id="services" class="services-section">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-container" id="services-container">
+                <!-- Services injected via JS -->
+            </div>
+        </section>
+
+        <section id="book" class="booking-section">
+            <div class="booking-container">
+                <div class="booking-form-wrapper">
+                    <h2>Book Your Wash</h2>
+                    <p class="form-subtitle">Select your details below.</p>
+
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" required placeholder="61 1234567">
+                            <span class="validation-msg" id="phone-msg"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="vehicle">Vehicle Model</label>
+                            <input type="text" id="vehicle" required placeholder="e.g., Tesla Model 3">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service-select">Select Service</label>
+                            <select id="service-select" required>
+                                <option value="" disabled selected>Choose a package...</option>
+                                <!-- Map via JS -->
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" required>
+                            <span class="validation-msg" id="date-msg"></span>
+                        </div>
+
+                        <div class="price-display">
+                            <span>Estimated Total:</span>
+                            <span id="total-price">$0.00</span>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submit-btn">Confirm Booking</button>
+                    </form>
+                </div>
+
+                <div class="bookings-display">
+                    <h3>Recent Bookings</h3>
+                    <div id="bookings-list" class="bookings-list">
+                        <!-- Bookings injected via JS -->
+                        <div class="empty-state">No bookings yet.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Carwash Company. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
